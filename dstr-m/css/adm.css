@@ -1,0 +1,188 @@
+
+/* Navbar Styles */
+.navbar {
+    background-color: #170229;
+    box-shadow: 0 2px 10px rgba(1, 220, 249, 0.7);
+    border-radius: 5px;
+}
+
+.navbar-brand {
+    font-weight: bold;
+   
+}
+.navbar-buttons .btn {
+    margin-left: 5px;
+    margin-bottom: 5px;
+}
+
+.navbar-buttons .btn-sm {
+    padding: 3px 8px;
+    font-size: 0.875rem;
+    border-radius: 4px;
+}
+.nav-link {
+    transition: color 0.3s ease;
+    border: 1;
+    color: bisque !important;
+    border-radius: 5px;
+    padding: 5px 10px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.nav-link:hover {
+    background-color: bisque;
+    color: #26282a !important;}
+
+.navbar-toggler {
+    border-color: #ffffff;
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(255, 255, 255, 0.5)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}
+
+.logout {
+    border: 1px solid bisque;
+    color: bisque !important;
+    border-radius: 5px;
+    padding: 5px 10px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.logout:hover {
+    background-color: bisque;
+    color: #26282a !important;
+}
+        .scrollable-section {
+            height: 99vh;
+            overflow-y: auto;
+            margin-bottom: 20px;
+            padding: 20px;
+            border-radius: 10px;
+            background-color: #230f34;
+            box-shadow: 0 2px 10px rgba(1, 220, 249, 0.7);
+
+        }
+
+        .footer {
+            background-color: #292b2c;
+            color: #ffffff;
+            text-align: center;
+            padding: 20px;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+        
+        .modal-content {
+            background-color: #333;  /* Dark background for the modal content */
+            color: #ccc;            /* Light text color for readability */
+        }
+        .modal-header, .modal-footer {
+            border-color: #444;    /* Slightly lighter border for header and footer */
+        }
+        .close {
+            color: #aaa;
+            opacity: 1;            /* Ensure the close button is visible */
+        }
+        .modal-body iframe {
+            width: 100%;
+            height: 400px;         /* Responsive height and width for iframe */
+        }
+
+
+        /* Width and height of the scrollbar */
+::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+}
+
+/* Background of the scrollbar track */
+::-webkit-scrollbar-track {
+    background: #1e1e1e; /* Dark background for the track */
+    border-radius: 10px;
+}
+
+/* Scrollbar thumb (the draggable part) */
+::-webkit-scrollbar-thumb {
+    background-color: #6f42c1; /* Blue color for the thumb */
+    border-radius: 10px;
+    border: 3px solid #1e1e1e; /* Add a border around the thumb to create space */
+}
+
+/* Hover effect for the scrollbar thumb */
+::-webkit-scrollbar-thumb:hover {
+    background-color: #0056b3; /* Darker blue when hovered */
+}
+
+/* Optional: Corner where two scrollbars meet (for both horizontal and vertical scrolling) */
+::-webkit-scrollbar-corner {
+    background-color: #1e1e1e; /* Match with track background */
+}
+
+body{
+    background-color: #170229;
+}
+
+
+.container {
+    max-width: 800px;
+    margin: 20px auto;
+    background-color: #170229;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 1 0 20px rgba(72, 0, 0, 0.875);
+}
+
+h2 {
+    color: #2a0198;
+    text-align: center;
+}
+
+p {
+    color: #ffcece;
+}
+
+.form-group label {
+    color: #131982;
+}
+
+.form-group textarea {
+    background-color: #3a3a3a;
+    color: #ffffff;
+    border: 1px solid #555555;
+}
+
+.form-group textarea:focus {
+    background-color: #4a4a4a;
+    border-color: #0a1fac;
+}
+
+.btn-primary {
+    background-color: #7300ff;
+    border: none;
+    color: #1a1a1a;
+    transition: background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #390067;
+}
+
+.faq-item {
+    border-bottom: 1px solid #444;
+    padding: 10px 0;
+}
+
+.faq-item:last-child {
+    border-bottom: none;
+}
+
+.faq-item h5 {
+    color: #2f1a65;
+}
+
+.faq-item p {
+    color: #cccccc;
+}
+    

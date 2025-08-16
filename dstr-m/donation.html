@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="images/dollar.png" type="image/png" sizes="16x16">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/5.1.3/css/bootstrap.min.css" rel="stylesheet">
+
+    <title>Donate</title>
+
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/5.1.3/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        $(document).ready(function() {
+            $('a.btn3').click(function(event) {
+                event.preventDefault();
+                var href = $(this).attr('href');
+                $('#myModal .modal-body iframe').attr('src', href);
+                $('#myModal').modal('show');
+            });
+
+            $('#myModal').on('hidden.bs.modal', function () {
+                $('#myModal .modal-body iframe').attr('src', '');
+            });
+        });
+    </script>
+
+    <style>
+        body {
+            background-image: url(images/donate-img.jpeg);
+            background-size: cover;
+            color: #fff;
+        }
+
+        h2 {
+            font-size: 50px;
+            font-family: 'Poppins', sans-serif;
+            text-transform: capitalize;
+            letter-spacing: 1px;
+            margin-top: 100px;
+            margin-bottom: 20px;
+        }
+
+        .wrapper {
+            margin: 150px auto;
+            text-align: center;
+            width: 100%;
+            position: relative;
+        }
+
+        .btn3 {
+            padding: 15px 100px;
+            margin: 80px 10px;
+            color: #fff;
+            border: 2px solid #fff;
+            border-radius: 5px;
+            font-family: 'Poppins', sans-serif;
+            text-transform: uppercase;
+            text-align: center;
+            position: relative;
+            text-decoration: none;
+            display: inline-block;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div id="header">
+        <script src="js/public_header.js"></script>
+    </div>
+    
+    <div class="modal fade" id="myModal" tabindex="-1" aria-labelledby="myModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-xl">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4 class="modal-title" id="myModalLabel">Webpage View</h4>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body" style="height: 70vh; overflow-y: auto;">
+                    <iframe src="" frameborder="0" style="width: 100%; height: 100%;"></iframe>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="wrapper">
+        <h2>Donate For Relief <br> @ The Relief-Camp Nexus </h2>
+        <a href="paymentPage.html" class="btn3">DONATE</a>
+    </div>
+</body>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+</html>
